@@ -124,8 +124,8 @@ function ChangePasswordPage({ navigation }: any) {
                                     <FormGroup
                                         label="Senha atual"
                                         error={
-                                            touched.currentPassword
-                                                ? String(errors.currentPassword)
+                                            touched.currentPassword && errors.currentPassword
+                                                ? errors.currentPassword
                                                 : undefined
                                         }
                                     >
@@ -144,8 +144,8 @@ function ChangePasswordPage({ navigation }: any) {
                                     <FormGroup
                                         label="Nova senha"
                                         error={
-                                            touched.newPassword
-                                                ? String(errors.newPassword)
+                                            touched.newPassword && errors.newPassword
+                                                ? errors.newPassword
                                                 : undefined
                                         }
                                     >
@@ -164,8 +164,8 @@ function ChangePasswordPage({ navigation }: any) {
                                     <FormGroup
                                         label="Confirmar nova senha"
                                         error={
-                                            touched.confirmPassword
-                                                ? String(errors.confirmPassword)
+                                            touched.confirmPassword && errors.confirmPassword
+                                                ? errors.confirmPassword
                                                 : undefined
                                         }
                                     >

@@ -130,7 +130,7 @@ function RegisterPage({ navigation }: any) {
                                     <FormGroup
                                         label="Nome"
                                         error={
-                                            touched.name
+                                            touched.name && errors.name
                                                 ? errors.name
                                                 : undefined
                                         }
@@ -149,7 +149,7 @@ function RegisterPage({ navigation }: any) {
                                     <FormGroup
                                         label="Email"
                                         error={
-                                            touched.email
+                                            touched.email && errors.email
                                                 ? errors.email
                                                 : undefined
                                         }
@@ -170,7 +170,7 @@ function RegisterPage({ navigation }: any) {
                                     <FormGroup
                                         label="Senha"
                                         error={
-                                            touched.password
+                                            touched.password && errors.password
                                                 ? errors.password
                                                 : undefined
                                         }
@@ -190,7 +190,7 @@ function RegisterPage({ navigation }: any) {
                                     <FormGroup
                                         label="Confirmar senha"
                                         error={
-                                            touched.confirmPassword
+                                            touched.confirmPassword && errors.confirmPassword
                                                 ? errors.confirmPassword
                                                 : undefined
                                         }

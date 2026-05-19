@@ -105,7 +105,7 @@ function LoginPage() {
                                     <FormGroup
                                         label="Email"
                                         error={
-                                            touched.email
+                                            touched.email && errors.email
                                                 ? errors.email
                                                 : undefined
                                         }
@@ -126,7 +126,7 @@ function LoginPage() {
                                     <FormGroup
                                         label="Senha"
                                         error={
-                                            touched.password
+                                            touched.password && errors.password
                                                 ? errors.password
                                                 : undefined
                                         }

@@ -76,7 +76,7 @@ function PostForm({
 
                     <FormGroup
                         label="Título"
-                        error={touched.title ? errors.title : undefined}>
+                        error={touched.title && errors.title ? errors.title : undefined}>
                         <Input
                             value={values.title}
                             onChangeText={handleChange("title")}
@@ -91,7 +91,7 @@ function PostForm({
                     <FormGroup
                         label="Conteúdo"
                         error={
-                            touched.content
+                            touched.content && errors.content
                                 ? errors.content
                                 : undefined
                         }
